@@ -20,4 +20,9 @@ Helper functions: `get_taken_slots` (booked time slots) and `has_role` (role che
 - Decide prices for any product that is not on the website.
 - Connect the Lovable project to this repository so the full source (code and images) is synced here.
 
+## Status update (30.12.2026)
+- Website natur-lee.com: DNS was pointed at Lovable on 28-29.12 and caused a "Project not found" error. The records were restored to WordPress.com and the site (root, www, sitemap) answers normally.
+- Social: the 37 scheduled product posts (18:00, 30.12 to 25.2) now publish to Instagram and LinkedIn. LinkedIn is a personal profile connected through Metricool. The 11:30 educational posts are being extended to LinkedIn in batches.
+- Security: the Supabase secret key is being rotated (new key first, then the old one is deleted). Keys are never stored here.
+
 _No keys, secrets or customer data are stored in this repository._

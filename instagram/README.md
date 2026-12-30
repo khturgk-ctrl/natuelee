@@ -1,5 +1,4 @@
-# Instagram product schedule
+# Instagram / LinkedIn schedule
 
-`schedule.csv` lists the 37 product posts scheduled in Metricool (Instagram only, 18:00, every post carries the AI-generated label).
-The daily 11:30 post is separate and is not listed here.
-Captions use general, cosmetic wording only, without medical claims.
+`schedule.csv` lists the 37 scheduled product posts (18:00, 30.12.2026 to 25.2.2027) with captions, image alt text, AI label and channels (`instagram+linkedin`).
+Scheduling is managed in Metricool. This file is a snapshot and may be out of date.
